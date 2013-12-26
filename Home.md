@@ -1,1 +1,1 @@
-Welcome to the abap2xlsx wiki!
+This community project allows you to generate Professional Excel spreadsheets directly from ABAP.
