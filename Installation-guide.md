@@ -39,3 +39,5 @@ I tried a new nugg import on a new system here the detailed steps I followed
 * Activate all demo reports
 
 Report ZAKE_SVN_A2X is used to retrieve and commit object into subversion server, Delete it if you are not a contributor.
+
+[Getting ABAP2XLSX to work on a 620 System](wiki/Getting-ABAP2XLSX-to-work-on-a-620-System)
