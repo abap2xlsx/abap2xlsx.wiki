@@ -2,5 +2,5 @@ This community project allows you to generate Professional Excel spreadsheets di
 
 **Resources**
 
-* [Installation guide](Installation-guide)
-* [abap2xlsx Calender Gallery](abap2xlsx-Calender-Gallery)
+* [Installation guide](wiki/Installation-guide)
+* [abap2xlsx Calender Gallery](wiki/abap2xlsx-Calender-Gallery)
