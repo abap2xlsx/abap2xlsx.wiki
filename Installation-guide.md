@@ -1,8 +1,8 @@
 This is a short guide in order to install abap2xlsx to your system; you can perform this activity either using STMS or SAPLink using nugg file.
 
 ## Prerequisites
-* SAPLink installed in your system. Don't forget to activate.
-* SAPLink plugins installed in your system: DDic, Interface 
+* [SAPlink](https://www.assembla.com/spaces/saplink/wiki) installed in your system.
+* [SAPlink Plugins](https://www.assembla.com/spaces/saplink-plugins/wiki) installed in your system: DDic, Interface (I would suggest to install the complete nugg package in build/SAPlink-plugins_Daily.nugg)
 
 ## Procedure
 Download the nugg file from [build folder](https://github.com/ivanfemia/abap2xlsx/tree/master/build) and save it locally on your system. Logon on your SAP system and execute report ZSAPLINK Select "Import Nugget" and locate your nugg file, check overwrite originals only if you have a previous installation of abap2xlsx and you want to update.
