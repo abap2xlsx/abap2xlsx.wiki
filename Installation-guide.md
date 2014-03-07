@@ -21,15 +21,17 @@ From SE80, select inactive objects
 ![SAPlink Install](http://www.plinky.it/images/github/saplinkinstall3.png)
  
 Activate objects in the following order:
-I tried a new nugg import on a new system here the detailed steps I followed
-* Activate all domains
-* Activate all data eleents
-* Activate all Database Tables / Structures except: ZEXCEL_S_FIELDCATALOG, ZEXCEL_S_WORKSHEET_COLUMNDIME, ZEXCEL_S_WORKSHEET_ROWDIMENSIO
-* Activate all Table Types except: ZEXCEL_T_FIELDCATALOG, ZEXCEL_T_WORKSHEET_COLUMNDIME, ZEXCEL_T_WORKSHEET_ROWDIMENSIO
-* Activate all interface/classes (activate anyway)
-* Activate remaining Database Tables /  Structures (if any error occurs open the structure and double click on  the class object, SAP needs to refresh its buffer): ZEXCEL_S_FIELDCATALOG, ZEXCEL_S_WORKSHEET_COLUMNDIME, ZEXCEL_S_WORKSHEET_ROWDIMENSIO
-* Activate remaining Table Types (if any error occurs open the structure and double click on the class object, SAP  needs to refresh its buffer): ZEXCEL_T_FIELDCATALOG, ZEXCEL_T_WORKSHEET_COLUMNDIME, ZEXCEL_T_WORKSHEET_ROWDIMENSIO
-* Activate all demo reports
+I tried a new nugg import on a new system here the detailed steps I performed:
+
+1. Activate all domains
+1. Activate all data elements
+1. Activate all Database Tables / Structures except: ZEXCEL_S_FIELDCATALOG, ZEXCEL_S_WORKSHEET_COLUMNDIME, ZEXCEL_S_WORKSHEET_ROWDIMENSIO
+1. Activate all Table Types except: ZEXCEL_T_FIELDCATALOG, ZEXCEL_T_WORKSHEET_COLUMNDIME, ZEXCEL_T_WORKSHEET_ROWDIMENSIO
+1. Activate all interface/classes (activate anyway)
+1. Activate remaining Database Tables /  Structures (if any error occurs open the structure and double click on  the class object, SAP needs to refresh its buffer): ZEXCEL_S_FIELDCATALOG, ZEXCEL_S_WORKSHEET_COLUMNDIME, ZEXCEL_S_WORKSHEET_ROWDIMENSIO
+1. Activate remaining Table Types (if any error occurs open the structure and double click on the class object, SAP  needs to refresh its buffer): ZEXCEL_T_FIELDCATALOG, ZEXCEL_T_WORKSHEET_COLUMNDIME, ZEXCEL_T_WORKSHEET_ROWDIMENSIO
+1. Activate all demo reports
+1. Due to a issue with interfaces in SAPlink you need to import the abap2xlsx nugget twice and activate again all the objects.
 
 Report ZAKE_SVN_A2X is used to retrieve and commit object into subversion server, Delete it if you are not a contributor.
 
