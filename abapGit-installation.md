@@ -4,5 +4,5 @@
 ## Procedure
 Execute abapGit report and select abap2xlsx from the list
 
-![abapGit Install](http://www.plinky.it/images/github/abapgitinstall1.png)
+![abapGit Install](http://www.plinky.it/images/github/abapgitinstall.png)
 
