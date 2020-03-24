@@ -6,3 +6,4 @@ Execute abapGit using the report **ZABAPGIT**, click on Explore, locate abap2xls
 
 ![abapGit Install](http://www.plinky.it/images/github/abapgitinstall.png)
 
+Don't forget to actually PULL the repository, once your local copy is initialized.
